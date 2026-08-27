@@ -1,8 +1,8 @@
 # Log4j FilteredObjectInputStream Bypass
 
-Pre-auth RCE on any Java service that deserializes `LogEvent` through Log4j's `FilteredObjectInputStream`. No credentials needed.
+Applications that deserialize untrusted Log4j `LogEvent`s (which is forbidden per [the](https://logging.apache.org/security.html) [documentation](https://logging.apache.org/security/faq.html#deserialization)) are vulnerable to RCE.
 
-Reported as [GitHub issue #4255](https://github.com/apache/logging-log4j2/issues/4255) on August 24, 2026.
+Reported as [GitHub issue #4255](https://github.com/apache/logging-log4j2/issues/4255#issuecomment-5434666570) on August 24, 2026.
 
 ## What it does
 
